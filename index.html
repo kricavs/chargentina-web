@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CH · Accesorios de Acero para Cañerías de Alta Presión</title>
+<meta name="description" content="Fabricación propia de accesorios de acero forjado para cañerías de alta presión. 50 años de experiencia. ASME · ASTM · NACE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --blue: #003076;
+  --deep: #041630;
+  --steel: #5C6774;
+  --green: #008C45;
+  --red: #CD212A;
+  --sky: #75AADB;
+  --gold: #F6B40E;
+  --white: #FFFFFF;
+  --offwhite: #f4f6f9;
+  --text: #1a1e2e;
+  --text-light: #5C6774;
+  --border: #e2e6ed;
+  --nav-h: 72px;
+  --max-w: 1200px;
+  --radius: 4px;
+  --radius-lg: 8px;
+  --transition: 0.3s ease;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+.mono { font-family: 'IBM Plex Mono', monospace; }
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  height: var(--nav-h);
+  display: flex; align-items: center;
+  padding: 0 40px;
+  transition: background var(--transition), box-shadow var(--transition);
+}
+nav.scrolled { background: var(--white); box-shadow: 0 1px 0 var(--border); }
+nav.scrolled .nav-logo-white { display: none; }
+nav.scrolled .nav-logo-dark { display: block; }
+nav:not(.scrolled) .nav-logo-dark { display: none; }
+.nav-inner { width: 100%; max-width: var(--max-w); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
+.nav-logo { height: 42px; width: auto; }
+.nav-links { display: flex; align-items: center; gap: 36px; }
+.nav-links a {
+  font-size: 14px; font-weight: 500; letter-spacing: .02em;
+  color: rgba(255,255,255,.85);
+  transition: color var(--transition);
+}
+nav.scrolled .nav-links a { color: var(--text); }
+.nav-links a:hover { color: var(--white); }
+nav.scrolled .nav-links a:hover { color: var(--blue); }
+.nav-right { display: flex; align-items: center; gap: 16px; }
+.btn-lang {
+  font-size: 12px; font-weight: 600; letter-spacing: .08em;
+  padding: 5px 12px; border-radius: 2px; cursor: pointer;
+  border: 1px solid rgba(255,255,255,.4);
+  color: rgba(255,255,255,.85);
+  background: transparent;
+  transition: all var(--transition);
+}
+nav.scrolled .btn-lang { border-color: var(--border); color: var(--steel); }
+.btn-lang:hover { border-color: var(--white); color: var(--white); }
+nav.scrolled .btn-lang:hover { border-color: var(--blue); color: var(--blue); }
+.btn-catalog-nav {
+  font-size: 13px; font-weight: 600; letter-spacing: .03em;
+  padding: 9px 20px; border-radius: var(--radius);
+  background: var(--blue); color: var(--white);
+  transition: background var(--transition);
+}
+.btn-catalog-nav:hover { background: #002560; }
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+.hamburger span { display: block; width: 24px; height: 2px; background: var(--white); transition: all var(--transition); border-radius: 2px; }
+nav.scrolled .hamburger span { background: var(--text); }
+.mobile-menu {
+  display: none; position: fixed; top: var(--nav-h); left: 0; right: 0;
+  background: var(--white); padding: 24px 40px 32px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.12); z-index: 999;
+  flex-direction: column; gap: 0;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a { font-size: 16px; font-weight: 500; color: var(--text); padding: 14px 0; border-bottom: 1px solid var(--border); }
+.mobile-menu a:last-child { border-bottom: none; }
+.mobile-menu .btn-catalog-nav { margin-top: 20px; text-align: center; display: block; }
+
+/* ── HERO ── */
+#hero {
+  min-height: 100vh;
+  background: var(--deep);
+  background-image:
+    linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+  background-size: 48px 48px;
+  position: relative; overflow: hidden;
+  display: flex; align-items: center;
+  padding-top: var(--nav-h);
+}
+.hero-inner {
+  max-width: var(--max-w); margin: 0 auto; padding: 80px 40px;
+  display: grid; grid-template-columns: 1fr 480px; gap: 60px; align-items: center;
+}
+.hero-tag {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--sky); margin-bottom: 24px;
+}
+.hero-tag::before { content:''; display:block; width:24px; height:1px; background:var(--sky); }
+h1 {
+  font-size: clamp(36px, 5vw, 62px);
+  font-weight: 800; line-height: 1.08; letter-spacing: -.03em;
+  color: var(--white); margin-bottom: 24px;
+}
+h1 em { font-style: normal; color: var(--sky); }
+.hero-sub {
+  font-size: 18px; font-weight: 400; line-height: 1.65;
+  color: rgba(255,255,255,.6); max-width: 480px; margin-bottom: 40px;
+}
+.hero-ctas { display: flex; gap: 16px; flex-wrap: wrap; }
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 15px; font-weight: 600; letter-spacing: .01em;
+  padding: 14px 28px; border-radius: var(--radius);
+  background: var(--white); color: var(--deep);
+  transition: all var(--transition);
+}
+.btn-primary:hover { background: var(--sky); }
+.btn-secondary {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 15px; font-weight: 500;
+  padding: 14px 28px; border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,.25); color: rgba(255,255,255,.85);
+  transition: all var(--transition);
+}
+.btn-secondary:hover { border-color: rgba(255,255,255,.6); color: var(--white); }
+.hero-graphic { position: relative; }
+
+/* Technical pipe fitting SVG illustration */
+.hero-svg-wrap { display: flex; align-items: center; justify-content: center; }
+.hero-badges {
+  display: flex; flex-wrap: wrap; gap: 10px; margin-top: 48px;
+}
+.hero-badge {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px; font-weight: 500; letter-spacing: .08em;
+  color: rgba(255,255,255,.5);
+  border: 1px solid rgba(255,255,255,.12);
+  padding: 6px 14px; border-radius: 2px;
+}
+
+/* ── TRUST STRIP ── */
+#trust {
+  background: var(--blue); padding: 0;
+}
+.trust-inner {
+  max-width: var(--max-w); margin: 0 auto;
+  display: grid; grid-template-columns: repeat(4, 1fr);
+}
+.trust-item {
+  padding: 32px 36px;
+  border-right: 1px solid rgba(255,255,255,.12);
+  display: flex; flex-direction: column; gap: 4px;
+}
+.trust-item:last-child { border-right: none; }
+.trust-num {
+  font-size: 36px; font-weight: 800; color: var(--white); letter-spacing: -.03em; line-height: 1;
+}
+.trust-num sup { font-size: 16px; font-weight: 600; vertical-align: super; }
+.trust-label { font-size: 13px; font-weight: 400; color: rgba(255,255,255,.6); line-height: 1.4; }
+
+/* ── SHARED SECTION ── */
+section { padding: 100px 40px; }
+.section-inner { max-width: var(--max-w); margin: 0 auto; }
+.section-tag {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--blue); display: flex; align-items: center; gap: 10px; margin-bottom: 16px;
+}
+.section-tag::before { content:''; display:block; width:20px; height:1px; background:var(--blue); }
+h2 {
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 800; letter-spacing: -.03em; line-height: 1.1;
+  color: var(--text); margin-bottom: 16px;
+}
+.section-lead {
+  font-size: 17px; color: var(--text-light); line-height: 1.65; max-width: 560px; margin-bottom: 56px;
+}
+
+/* ── PRODUCTS ── */
+#productos { background: var(--offwhite); }
+.prod-filters {
+  display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 40px;
+}
+.filter-btn {
+  font-size: 13px; font-weight: 500;
+  padding: 8px 18px; border-radius: 2px; cursor: pointer;
+  border: 1px solid var(--border); background: var(--white); color: var(--steel);
+  transition: all var(--transition);
+}
+.filter-btn.active, .filter-btn:hover {
+  background: var(--blue); border-color: var(--blue); color: var(--white);
+}
+.prod-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1px; background: var(--border);
+}
+.prod-card {
+  background: var(--white); padding: 28px 24px;
+  display: flex; flex-direction: column; gap: 12px;
+  transition: all var(--transition); cursor: default;
+}
+.prod-card:hover { background: var(--deep); }
+.prod-card:hover .prod-name { color: var(--white); }
+.prod-card:hover .prod-spec { color: rgba(255,255,255,.5); }
+.prod-card:hover .prod-tags span { border-color: rgba(255,255,255,.2); color: rgba(255,255,255,.6); }
+.prod-card:hover .prod-icon path,
+.prod-card:hover .prod-icon circle,
+.prod-card:hover .prod-icon rect { stroke: rgba(255,255,255,.4); }
+.prod-icon { width: 36px; height: 36px; margin-bottom: 4px; }
+.prod-name {
+  font-size: 14px; font-weight: 700; letter-spacing: .01em;
+  color: var(--text); line-height: 1.3; transition: color var(--transition);
+}
+.prod-spec {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px; color: var(--steel); transition: color var(--transition);
+}
+.prod-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.prod-tags span {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px; font-weight: 500; letter-spacing: .06em;
+  border: 1px solid var(--border); color: var(--steel);
+  padding: 3px 8px; border-radius: 2px; transition: all var(--transition);
+}
+
+/* ── WHY CH ── */
+#diferencial { background: var(--white); }
+.diff-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
+  background: var(--border); margin-top: 0;
+}
+.diff-card {
+  background: var(--white); padding: 40px 36px;
+  display: flex; flex-direction: column; gap: 16px;
+  transition: background var(--transition);
+}
+.diff-card:hover { background: var(--offwhite); }
+.diff-num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px; font-weight: 500; letter-spacing: .1em;
+  color: var(--blue);
+}
+.diff-title { font-size: 20px; font-weight: 700; color: var(--text); line-height: 1.2; }
+.diff-body { font-size: 15px; color: var(--text-light); line-height: 1.7; }
+.diff-line { width: 32px; height: 2px; background: var(--blue); margin-bottom: 8px; }
+
+/* ── INDUSTRIES ── */
+#industrias { background: var(--deep); }
+#industrias h2 { color: var(--white); }
+#industrias .section-tag { color: var(--sky); }
+#industrias .section-tag::before { background: var(--sky); }
+#industrias .section-lead { color: rgba(255,255,255,.55); }
+.ind-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
+  background: rgba(255,255,255,.06);
+}
+.ind-card {
+  background: var(--deep); padding: 40px 36px;
+  display: flex; flex-direction: column; gap: 12px;
+  border: 1px solid rgba(255,255,255,.06);
+  transition: background var(--transition);
+}
+.ind-card:hover { background: rgba(255,255,255,.04); }
+.ind-icon { width: 44px; height: 44px; margin-bottom: 8px; }
+.ind-title { font-size: 20px; font-weight: 700; color: var(--white); }
+.ind-body { font-size: 14px; color: rgba(255,255,255,.5); line-height: 1.7; }
+.ind-products {
+  margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px;
+}
+.ind-products span {
+  font-family: 'IBM Plex Mono', monospace; font-size: 10px;
+  color: var(--sky); border: 1px solid rgba(117,170,219,.25); padding: 4px 10px; border-radius: 2px;
+}
+
+/* ── NORMAS ── */
+#normas { background: var(--offwhite); }
+.normas-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.norma-card {
+  background: var(--white); border: 1px solid var(--border);
+  padding: 36px 32px; border-radius: var(--radius-lg);
+  display: flex; flex-direction: column; gap: 12px;
+}
+.norma-badge {
+  display: inline-block;
+  font-family: 'IBM Plex Mono', monospace; font-size: 22px; font-weight: 500;
+  color: var(--blue); letter-spacing: -.01em; margin-bottom: 4px;
+}
+.norma-title { font-size: 15px; font-weight: 600; color: var(--text); }
+.norma-body { font-size: 14px; color: var(--text-light); line-height: 1.7; }
+
+/* ── CLIENTS ── */
+#clientes { background: var(--white); padding: 64px 40px; }
+.clientes-inner { max-width: var(--max-w); margin: 0 auto; }
+.clients-label {
+  font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 500;
+  letter-spacing: .12em; color: var(--steel); text-transform: uppercase;
+  text-align: center; margin-bottom: 36px;
+}
+.clients-row {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0;
+}
+.client-name {
+  font-size: 15px; font-weight: 600; color: var(--steel);
+  padding: 12px 32px; border-right: 1px solid var(--border);
+  transition: color var(--transition); white-space: nowrap;
+}
+.client-name:last-child { border-right: none; }
+.client-name:hover { color: var(--blue); }
+
+/* ── CATALOG CTA ── */
+#catalogo {
+  background: var(--blue); padding: 96px 40px;
+}
+.cat-inner {
+  max-width: var(--max-w); margin: 0 auto;
+  display: grid; grid-template-columns: 1fr auto; gap: 60px; align-items: center;
+}
+#catalogo .section-tag { color: rgba(255,255,255,.6); }
+#catalogo .section-tag::before { background: rgba(255,255,255,.4); }
+#catalogo h2 { color: var(--white); margin-bottom: 12px; }
+.cat-lead { font-size: 17px; color: rgba(255,255,255,.65); line-height: 1.65; max-width: 520px; }
+.cat-cta-wrap { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.btn-download {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-size: 16px; font-weight: 700; letter-spacing: .01em;
+  padding: 18px 36px; border-radius: var(--radius);
+  background: var(--white); color: var(--blue);
+  white-space: nowrap; transition: all var(--transition);
+  box-shadow: 0 4px 24px rgba(0,0,0,.15);
+}
+.btn-download:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(0,0,0,.2); }
+.cat-note { font-size: 12px; color: rgba(255,255,255,.4); text-align: center; }
+
+/* ── CONTACTO ── */
+#contacto { background: var(--white); }
+.contact-grid { display: grid; grid-template-columns: 1fr 440px; gap: 80px; align-items: start; }
+.contact-info { display: flex; flex-direction: column; gap: 32px; margin-top: 40px; }
+.contact-detail { display: flex; gap: 16px; align-items: flex-start; }
+.c-icon { width: 40px; height: 40px; background: var(--offwhite); border-radius: var(--radius); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.c-label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--steel); margin-bottom: 4px; }
+.c-val { font-size: 15px; color: var(--text); font-weight: 500; }
+.c-val a { color: var(--blue); }
+.contact-form { display: flex; flex-direction: column; gap: 16px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.form-group label { font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--steel); }
+.form-group input,
+.form-group select,
+.form-group textarea {
+  font-family: 'Inter', sans-serif; font-size: 14px;
+  padding: 12px 16px; border: 1px solid var(--border); border-radius: var(--radius);
+  color: var(--text); background: var(--white);
+  transition: border-color var(--transition);
+  outline: none;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus { border-color: var(--blue); }
+.form-group textarea { resize: vertical; min-height: 120px; }
+.btn-submit {
+  font-size: 15px; font-weight: 600; padding: 14px 32px;
+  background: var(--blue); color: var(--white); border: none;
+  border-radius: var(--radius); cursor: pointer; transition: background var(--transition);
+  font-family: 'Inter', sans-serif;
+}
+.btn-submit:hover { background: #002560; }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--deep); padding: 64px 40px 32px;
+}
+.footer-inner { max-width: var(--max-w); margin: 0 auto; }
+.footer-top {
+  display: grid; grid-template-columns: 240px 1fr 1fr 1fr; gap: 60px;
+  padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.footer-logo { height: 48px; margin-bottom: 16px; }
+.footer-tagline { font-size: 13px; color: rgba(255,255,255,.4); line-height: 1.6; }
+.footer-col-title { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.4); margin-bottom: 20px; }
+.footer-col a { display: block; font-size: 14px; color: rgba(255,255,255,.6); padding: 5px 0; transition: color var(--transition); }
+.footer-col a:hover { color: var(--white); }
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: 24px; gap: 16px; flex-wrap: wrap;
+}
+.footer-copy { font-size: 12px; color: rgba(255,255,255,.3); }
+.footer-norms { display: flex; gap: 16px; }
+.footer-norms span {
+  font-family: 'IBM Plex Mono', monospace; font-size: 11px;
+  color: rgba(255,255,255,.3); letter-spacing: .06em;
+}
+
+/* ── WHATSAPP FLOAT ── */
+.wa-float {
+  position: fixed; bottom: 28px; right: 28px; z-index: 900;
+  width: 56px; height: 56px; border-radius: 50%;
+  background: #25D366; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,.4);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.wa-float:hover { transform: scale(1.08); box-shadow: 0 6px 28px rgba(37,211,102,.5); }
+
+/* ── ANIMATIONS ── */
+.reveal {
+  opacity: 0; transform: translateY(28px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+.reveal.visible { opacity: 1; transform: none; }
+.reveal-delay-1 { transition-delay: .1s; }
+.reveal-delay-2 { transition-delay: .2s; }
+.reveal-delay-3 { transition-delay: .3s; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-graphic { display: none; }
+  .diff-grid { grid-template-columns: 1fr 1fr; }
+  .ind-grid { grid-template-columns: 1fr 1fr; }
+  .normas-grid { grid-template-columns: 1fr 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 40px; }
+  .cat-inner { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  section { padding: 72px 24px; }
+  nav { padding: 0 24px; }
+  #clientes { padding: 48px 24px; }
+  #catalogo { padding: 72px 24px; }
+  footer { padding: 48px 24px 28px; }
+  .nav-links, .btn-catalog-nav { display: none; }
+  .btn-lang { display: none; }
+  .hamburger { display: flex; }
+  .trust-inner { grid-template-columns: 1fr 1fr; }
+  .trust-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,.12); padding: 24px 24px; }
+  .trust-item:nth-child(2n) { border-bottom: 1px solid rgba(255,255,255,.12); }
+  .diff-grid { grid-template-columns: 1fr; }
+  .ind-grid { grid-template-columns: 1fr; }
+  .normas-grid { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr; gap: 32px; }
+  .form-row { grid-template-columns: 1fr; }
+  .hero-inner { padding: 60px 0; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <!-- Logo blanco (sobre hero) -->
+    <a href="#hero">
+      <svg class="nav-logo nav-logo-white" viewBox="0 0 581.81 620.81" xmlns="http://www.w3.org/2000/svg">
+        <path fill="#fff" d="M521.43,360.96c2.95.74,5.91,14.76-2.27,23.16l-15.87,16.29c-17.91,18.38-39.82,31.82-63.79,41.32-3.39,1.34-6.61,3.1-10.43,1.35-1.98-7.4-2.19-15.4,4.25-17.38,6.28-1.93,10.81-6.11,13.16-12.26.75-1.95,1.6-4.18,1.79-6.26l.56-6.14-.21-53.89-.58-19.54c-1.29-1.68-4.48-5.16-6.76-5.28l-63.11-.14c-3.68,0-6.36,1.17-9.09,3.77-4.24,4.04-3.01,10.1-3.04,15.67l-.13,21.94v54.26s.65,15.16.65,15.16c.32,7.39,7.92,13.18,14.76,10.86,2.37-.8,4.89-1.63,6.9-.38,3.41,2.11,4.66,10.15,2.48,13.42-1.24,1.86-3.98,3.17-6.57,3.77l-7.79,1.79-16.74,3.53-17.9,3.1-19.38,1.62c-9.25.77-18.16,2.67-27.5,1.82-4.79-.44-7.08-10.18-3.55-14.81,1.79-2.35,4.53-3.14,7.92-3.17,5.9-.06,12.29-3.68,13.82-9.74l.47-9.39c.27-5.31.24-10.16.32-15.37l.09-6.31-.13-24.2-.08-21.84-.15-17.33-.28-171.75c0-5.19-4.62-10.26-8.87-11.79s-8.97-.71-12.73-2.44c-4.31-1.99-4.19-16.35,1.75-16.31l17.63.11,8.35.61,11.9.83,8.07.83,10.34,1.48,13.51,2.04,20.89,4.36c4.48.93,7.2,3.2,6.96,8.35-.15,3.2-.46,6.59-1.3,10.03-2.57.73-5.83.34-8.09-.82-5.86-3.02-11.73.78-14.6,7.11l-.37,59.18-.33,39.12c-.03,3.95,2.59,8.85,6.73,9.35l7.41.91h62.25c3.57,0,6.16-3.6,6.16-6.77l-.06-63.85c0-3.13-.39-7.33-1.03-10.18-1.75-7.76-9.37-12.44-16.11-14.88-3.07-1.11-3.67-3.32-3.88-6.19-.26-3.57-.3-6.81.32-10.3.51-2.87,2.93-4.88,5.8-3.8l9.79,3.7c18.36,9.15,35.51,19.63,50.87,33.19,9.07,8,17.29,15.97,24.25,25.76,6.31,8.87,4.23,18.93.41,19.37-1.05.12-3.06-.89-3.78-1.64l-3.42-3.58c-1.89-1.98-5.22-2.34-7.46-.26-1.81,1.69-4.14,4.83-4.16,7.6l-.29,69.89-.02,17.25.24,11.2c.13,5.9,4.15,10.39,7.79,10.2,1.65-.09,3.72-1.34,5.11-2.52l4.42-3.76c.74-.63,2.88-1.2,3.74-.99Z"/>
+        <path fill="#fff" d="M233.78,375.58c4.75-4.52,12.26-3.6,15.48,1.83l.39,35.32.15,25.59v7.58s.17,22.23.17,22.23c.03,4.17-4.61,5.15-7.84,4.24l-8.9-2.5-15.69-5.65-8.48-2.7-13.39-3.03-28.12-6.85c-17.74-4.32-33.96-11.31-50.01-20.16l-16.21-10.48-7.24-5.6c-16.52-12.78-29.24-29.64-38.61-48.31-5.65-11.27-8.62-22.37-11.09-34.5-1.65-8.11-1.55-16.12-1.62-24.52-.07-8.36.43-16.19,2.67-24.16l3.12-11.04,3.35-8.68c4.66-12.08,11.58-22.32,19.63-32.5,19.74-24.95,49.28-39.11,79.34-48.15l16.11-3.45c6.38-1.37,12.35-1.67,19.04-1.88l14.82-.45c23.73-.72,24.25-19.73,29.34-24.99,4.36-4.49,19.84-5.4,19.84,1.18v102.6c-.02,2.12-1.54,5.7-3.06,6.58-3.98,2.31-8.92,2.5-13.17.61-4.03-4.6-2.21-12.98-6.65-23.59l-3.51-8.4c-5.96-14.25-24.58-26.11-39.2-28.52-16.69-2.75-32.91.38-47.14,9.52-10.64,6.83-18.1,17.07-25.02,27.62l-3.05,5.95-3.36,7.81c-3.17,7.37-5.06,14.88-6.34,22.76l-1.86,11.47-.79,9.49.03,26.99,2.46,17.55,5.52,22.82c4.68,15.08,12.17,28.1,23.41,39.22l7.13,7.04c5.35,3.95,10.67,8.2,16.9,10.55l7,2.64c6.05,2.28,12.64,2.85,19.17,3.13l9.12-1.04c5.07-.58,9.27-2.07,13.86-4.13,11.07-4.96,19.14-13.9,24.02-25.15l3.31-7.63,5-14.26Z"/>
+        <ellipse fill="none" stroke="#fff" stroke-width="4" stroke-miterlimit="10" cx="290.91" cy="310.41" rx="265.65" ry="181.85"/>
+        <ellipse fill="none" stroke="#fff" stroke-width="10" stroke-miterlimit="10" cx="290.91" cy="310.41" rx="283.91" ry="194.34"/>
+      </svg>
+      <!-- Logo azul (sobre fondo blanco) -->
+      <svg class="nav-logo nav-logo-dark" viewBox="0 0 581.81 620.81" xmlns="http://www.w3.org/2000/svg">
+        <path fill="#27348b" d="M521.43,360.96c2.95.74,5.91,14.76-2.27,23.16l-15.87,16.29c-17.91,18.38-39.82,31.82-63.79,41.32-3.39,1.34-6.61,3.1-10.43,1.35-1.98-7.4-2.19-15.4,4.25-17.38,6.28-1.93,10.81-6.11,13.16-12.26.75-1.95,1.6-4.18,1.79-6.26l.56-6.14-.21-53.89-.58-19.54c-1.29-1.68-4.48-5.16-6.76-5.28l-63.11-.14c-3.68,0-6.36,1.17-9.09,3.77-4.24,4.04-3.01,10.1-3.04,15.67l-.13,21.94v54.26s.65,15.16.65,15.16c.32,7.39,7.92,13.18,14.76,10.86,2.37-.8,4.89-1.63,6.9-.38,3.41,2.11,4.66,10.15,2.48,13.42-1.24,1.86-3.98,3.17-6.57,3.77l-7.79,1.79-16.74,3.53-17.9,3.1-19.38,1.62c-9.25.77-18.16,2.67-27.5,1.82-4.79-.44-7.08-10.18-3.55-14.81,1.79-2.35,4.53-3.14,7.92-3.17,5.9-.06,12.29-3.68,13.82-9.74l.47-9.39c.27-5.31.24-10.16.32-15.37l.09-6.31-.13-24.2-.08-21.84-.15-17.33-.28-171.75c0-5.19-4.62-10.26-8.87-11.79s-8.97-.71-12.73-2.44c-4.31-1.99-4.19-16.35,1.75-16.31l17.63.11,8.35.61,11.9.83,8.07.83,10.34,1.48,13.51,2.04,20.89,4.36c4.48.93,7.2,3.2,6.96,8.35-.15,3.2-.46,6.59-1.3,10.03-2.57.73-5.83.34-8.09-.82-5.86-3.02-11.73.78-14.6,7.11l-.37,59.18-.33,39.12c-.03,3.95,2.59,8.85,6.73,9.35l7.41.91h62.25c3.57,0,6.16-3.6,6.16-6.77l-.06-63.85c0-3.13-.39-7.33-1.03-10.18-1.75-7.76-9.37-12.44-16.11-14.88-3.07-1.11-3.67-3.32-3.88-6.19-.26-3.57-.3-6.81.32-10.3.51-2.87,2.93-4.88,5.8-3.8l9.79,3.7c18.36,9.15,35.51,19.63,50.87,33.19,9.07,8,17.29,15.97,24.25,25.76,6.31,8.87,4.23,18.93.41,19.37-1.05.12-3.06-.89-3.78-1.64l-3.42-3.58c-1.89-1.98-5.22-2.34-7.46-.26-1.81,1.69-4.14,4.83-4.16,7.6l-.29,69.89-.02,17.25.24,11.2c.13,5.9,4.15,10.39,7.79,10.2,1.65-.09,3.72-1.34,5.11-2.52l4.42-3.76c.74-.63,2.88-1.2,3.74-.99Z"/>
+        <path fill="#27348b" d="M233.78,375.58c4.75-4.52,12.26-3.6,15.48,1.83l.39,35.32.15,25.59v7.58s.17,22.23.17,22.23c.03,4.17-4.61,5.15-7.84,4.24l-8.9-2.5-15.69-5.65-8.48-2.7-13.39-3.03-28.12-6.85c-17.74-4.32-33.96-11.31-50.01-20.16l-16.21-10.48-7.24-5.6c-16.52-12.78-29.24-29.64-38.61-48.31-5.65-11.27-8.62-22.37-11.09-34.5-1.65-8.11-1.55-16.12-1.62-24.52-.07-8.36.43-16.19,2.67-24.16l3.12-11.04,3.35-8.68c4.66-12.08,11.58-22.32,19.63-32.5,19.74-24.95,49.28-39.11,79.34-48.15l16.11-3.45c6.38-1.37,12.35-1.67,19.04-1.88l14.82-.45c23.73-.72,24.25-19.73,29.34-24.99,4.36-4.49,19.84-5.4,19.84,1.18v102.6c-.02,2.12-1.54,5.7-3.06,6.58-3.98,2.31-8.92,2.5-13.17.61-4.03-4.6-2.21-12.98-6.65-23.59l-3.51-8.4c-5.96-14.25-24.58-26.11-39.2-28.52-16.69-2.75-32.91.38-47.14,9.52-10.64,6.83-18.1,17.07-25.02,27.62l-3.05,5.95-3.36,7.81c-3.17,7.37-5.06,14.88-6.34,22.76l-1.86,11.47-.79,9.49.03,26.99,2.46,17.55,5.52,22.82c4.68,15.08,12.17,28.1,23.41,39.22l7.13,7.04c5.35,3.95,10.67,8.2,16.9,10.55l7,2.64c6.05,2.28,12.64,2.85,19.17,3.13l9.12-1.04c5.07-.58,9.27-2.07,13.86-4.13,11.07-4.96,19.14-13.9,24.02-25.15l3.31-7.63,5-14.26Z"/>
+        <ellipse fill="none" stroke="#27348b" stroke-width="4" stroke-miterlimit="10" cx="290.91" cy="310.41" rx="265.65" ry="181.85"/>
+        <ellipse fill="none" stroke="#27348b" stroke-width="10" stroke-miterlimit="10" cx="290.91" cy="310.41" rx="283.91" ry="194.34"/>
+      </svg>
+    </a>
+    <div class="nav-links">
+      <a href="#diferencial" data-es="Empresa" data-en="Company">Empresa</a>
+      <a href="#productos" data-es="Productos" data-en="Products">Productos</a>
+      <a href="#normas" data-es="Calidad" data-en="Quality">Calidad</a>
+      <a href="#catalogo" data-es="Catálogo" data-en="Catalogue">Catálogo</a>
+      <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+    </div>
+    <div class="nav-right">
+      <button class="btn-lang" onclick="toggleLang()" id="lang-btn">EN</button>
+      <a href="catalogo/CH-Catalogo-Tecnico.pdf" download class="btn-catalog-nav" data-es="Descargar catálogo" data-en="Download catalogue">Descargar catálogo</a>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#diferencial" onclick="toggleMenu()" data-es="Empresa" data-en="Company">Empresa</a>
+  <a href="#productos" onclick="toggleMenu()" data-es="Productos" data-en="Products">Productos</a>
+  <a href="#normas" onclick="toggleMenu()" data-es="Calidad" data-en="Quality">Calidad</a>
+  <a href="#catalogo" onclick="toggleMenu()" data-es="Catálogo" data-en="Catalogue">Catálogo</a>
+  <a href="#contacto" onclick="toggleMenu()" data-es="Contacto" data-en="Contact">Contacto</a>
+  <a href="catalogo/CH-Catalogo-Tecnico.pdf" download class="btn-catalog-nav" data-es="Descargar catálogo" data-en="Download catalogue">Descargar catálogo</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-tag" data-es="Fabricación propia · Desde 1975" data-en="In-house manufacturing · Since 1975">Fabricación propia · Desde 1975</div>
+      <h1 data-es="Accesorios de acero forjado para cañerías de <em>alta presión</em>" data-en="Forged steel accessories for <em>high-pressure</em> piping systems">Accesorios de acero forjado para cañerías de <em>alta presión</em></h1>
+      <p class="hero-sub" data-es="Fabricación propia, stock permanente y asesoramiento técnico para Oil &amp; Gas, redes de incendio y aplicaciones petroquímicas." data-en="In-house manufacturing, permanent stock and technical support for Oil &amp; Gas, fire networks and petrochemical applications.">Fabricación propia, stock permanente y asesoramiento técnico para Oil &amp; Gas, redes de incendio y aplicaciones petroquímicas.</p>
+      <div class="hero-ctas">
+        <a href="catalogo/CH-Catalogo-Tecnico.pdf" download class="btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span data-es="Descargar catálogo técnico" data-en="Download technical catalogue">Descargar catálogo técnico</span>
+        </a>
+        <a href="#contacto" class="btn-secondary">
+          <span data-es="Consulta técnica" data-en="Technical inquiry">Consulta técnica</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+      <div class="hero-badges">
+        <span class="hero-badge">ASME B16.11</span>
+        <span class="hero-badge">ASTM A105</span>
+        <span class="hero-badge">NACE MR0175</span>
+        <span class="hero-badge">NPT · BSPT · SW</span>
+      </div>
+    </div>
+    <div class="hero-graphic">
+      <div class="hero-svg-wrap">
+        <!-- Technical pipe fitting cross-section illustration -->
+        <svg viewBox="0 0 400 420" width="400" height="420" xmlns="http://www.w3.org/2000/svg" style="opacity:.85">
+          <!-- Outer pipe body -->
+          <rect x="140" y="60" width="120" height="300" rx="4" fill="none" stroke="rgba(117,170,219,.35)" stroke-width="1"/>
+          <!-- Inner bore -->
+          <rect x="170" y="60" width="60" height="300" rx="2" fill="rgba(4,22,48,.6)" stroke="rgba(117,170,219,.2)" stroke-width="1"/>
+          <!-- Top end face -->
+          <ellipse cx="200" cy="60" rx="60" ry="12" fill="none" stroke="rgba(117,170,219,.4)" stroke-width="1"/>
+          <ellipse cx="200" cy="60" rx="30" ry="6" fill="none" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <!-- Bottom end face -->
+          <ellipse cx="200" cy="360" rx="60" ry="12" fill="none" stroke="rgba(117,170,219,.4)" stroke-width="1"/>
+          <ellipse cx="200" cy="360" rx="30" ry="6" fill="none" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <!-- Thread marks top -->
+          <line x1="140" y1="90" x2="170" y2="83" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <line x1="140" y1="100" x2="170" y2="93" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <line x1="140" y1="110" x2="170" y2="103" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <line x1="140" y1="120" x2="170" y2="113" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <line x1="260" y1="90" x2="230" y2="83" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <line x1="260" y1="100" x2="230" y2="93" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <line x1="260" y1="110" x2="230" y2="103" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <line x1="260" y1="120" x2="230" y2="113" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <!-- Thread marks bottom -->
+          <line x1="140" y1="300" x2="170" y2="307" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <line x1="140" y1="310" x2="170" y2="317" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <line x1="140" y1="320" x2="170" y2="327" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <line x1="140" y1="330" x2="170" y2="337" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <line x1="260" y1="300" x2="230" y2="307" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <line x1="260" y1="310" x2="230" y2="317" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <line x1="260" y1="320" x2="230" y2="327" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <line x1="260" y1="330" x2="230" y2="337" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <!-- Center horizontal branch (T fitting) -->
+          <rect x="60" y="185" width="280" height="50" rx="3" fill="none" stroke="rgba(117,170,219,.3)" stroke-width="1"/>
+          <rect x="60" y="198" width="280" height="24" rx="2" fill="rgba(4,22,48,.5)" stroke="rgba(117,170,219,.15)" stroke-width="1"/>
+          <!-- Branch left face -->
+          <ellipse cx="60" cy="210" rx="12" ry="25" fill="none" stroke="rgba(117,170,219,.35)" stroke-width="1"/>
+          <!-- Branch right face -->
+          <ellipse cx="340" cy="210" rx="12" ry="25" fill="none" stroke="rgba(117,170,219,.35)" stroke-width="1"/>
+          <!-- Dimension lines -->
+          <line x1="60" y1="30" x2="340" y2="30" stroke="rgba(117,170,219,.2)" stroke-width="1" stroke-dasharray="4,4"/>
+          <line x1="60" y1="26" x2="60" y2="34" stroke="rgba(117,170,219,.3)" stroke-width="1"/>
+          <line x1="340" y1="26" x2="340" y2="34" stroke="rgba(117,170,219,.3)" stroke-width="1"/>
+          <text x="200" y="27" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="rgba(117,170,219,.5)">280 mm</text>
+          <!-- Side dimension -->
+          <line x1="290" y1="60" x2="290" y2="360" stroke="rgba(117,170,219,.15)" stroke-width="1" stroke-dasharray="4,4"/>
+          <line x1="286" y1="60" x2="294" y2="60" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <line x1="286" y1="360" x2="294" y2="360" stroke="rgba(117,170,219,.25)" stroke-width="1"/>
+          <text x="308" y="215" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="rgba(117,170,219,.5)" transform="rotate(90,308,215)">300 mm</text>
+          <!-- Label -->
+          <text x="200" y="400" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="rgba(117,170,219,.4)" letter-spacing="2">TEE ROSCADA · SW</text>
+          <!-- Center mark -->
+          <line x1="193" y1="207" x2="207" y2="213" stroke="rgba(117,170,219,.3)" stroke-width="1"/>
+          <line x1="193" y1="213" x2="207" y2="207" stroke="rgba(117,170,219,.3)" stroke-width="1"/>
+          <circle cx="200" cy="210" r="3" fill="none" stroke="rgba(117,170,219,.4)" stroke-width="1"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div id="trust">
+  <div class="trust-inner">
+    <div class="trust-item reveal">
+      <span class="trust-num">50<sup data-es="años" data-en="yrs">años</sup></span>
+      <span class="trust-label" data-es="de experiencia industrial" data-en="of industrial experience">de experiencia industrial</span>
+    </div>
+    <div class="trust-item reveal reveal-delay-1">
+      <span class="trust-num">20</span>
+      <span class="trust-label" data-es="familias de productos en stock" data-en="product families in stock">familias de productos en stock</span>
+    </div>
+    <div class="trust-item reveal reveal-delay-2">
+      <span class="trust-num">95<sup>%</sup></span>
+      <span class="trust-label" data-es="de disponibilidad inmediata" data-en="immediate availability">de disponibilidad inmediata</span>
+    </div>
+    <div class="trust-item reveal reveal-delay-3">
+      <span class="trust-num mono" style="font-size:22px;letter-spacing:-.01em;line-height:1.3">ASME<br>ASTM · NACE</span>
+      <span class="trust-label" data-es="normas internacionales" data-en="international standards">normas internacionales</span>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCTOS -->
+<section id="productos">
+  <div class="section-inner">
+    <div class="section-tag" data-es="Líneas de producto" data-en="Product lines">Líneas de producto</div>
+    <h2 data-es="20 familias de accesorios de acero forjado" data-en="20 families of forged steel accessories">20 familias de accesorios de acero forjado</h2>
+    <p class="section-lead" data-es="Rosca NPT y BSPT, conexión a soldar (SW) y socket weld. Fabricación propia con control de calidad en cada etapa." data-en="NPT and BSPT threads, socket weld (SW) connections. In-house manufacturing with quality control at every stage.">Rosca NPT y BSPT, conexión a soldar (SW) y socket weld. Fabricación propia con control de calidad en cada etapa.</p>
+    <div class="prod-filters">
+      <button class="filter-btn active" data-filter="all" data-es="Todos" data-en="All" onclick="filterProds(this,'all')">Todos</button>
+      <button class="filter-btn" data-filter="codos" data-es="Codos" data-en="Elbows" onclick="filterProds(this,'codos')">Codos</button>
+      <button class="filter-btn" data-filter="tees" data-es="Tees y Ramales" data-en="Tees &amp; Outlets" onclick="filterProds(this,'tees')">Tees y Ramales</button>
+      <button class="filter-btn" data-filter="cuplas" data-es="Cuplas y Niples" data-en="Couplings &amp; Nipples" onclick="filterProds(this,'cuplas')">Cuplas y Niples</button>
+      <button class="filter-btn" data-filter="tapones" data-es="Tapones y Uniones" data-en="Plugs &amp; Unions" onclick="filterProds(this,'tapones')">Tapones y Uniones</button>
+    </div>
+    <div class="prod-grid" id="prod-grid">
+
+      <!-- CODOS -->
+      <div class="prod-card reveal" data-cat="codos">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><path d="M6 30 Q6 6 30 6"/><path d="M6 30v-6M30 6h-6"/></svg>
+        <div class="prod-name" data-es="Codo 90°" data-en="90° Elbow">Codo 90°</div>
+        <div class="prod-spec">Class 3000 · 6000</div>
+        <div class="prod-tags"><span>NPT</span><span>BSPT</span><span>SW</span></div>
+      </div>
+
+      <div class="prod-card reveal reveal-delay-1" data-cat="codos">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><path d="M6 30 Q6 14 22 6"/><path d="M6 30v-6M22 6l5-3"/></svg>
+        <div class="prod-name" data-es="Codo 45°" data-en="45° Elbow">Codo 45°</div>
+        <div class="prod-spec">Class 3000 · 6000</div>
+        <div class="prod-tags"><span>NPT</span><span>BSPT</span><span>SW</span></div>
+      </div>
+
+      <div class="prod-card reveal reveal-delay-2" data-cat="codos">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><path d="M6 18 Q6 6 18 6"/><path d="M6 18v-5M18 6h5"/><circle cx="18" cy="18" r="5"/></svg>
+        <div class="prod-name" data-es="Codo MH (Macho-Hembra)" data-en="MH Elbow (Male-Female)">Codo MH (Macho-Hembra)</div>
+        <div class="prod-spec">Class 3000</div>
+        <div class="prod-tags"><span>NPT</span><span>BSPT</span></div>
+      </div>
+
+      <div class="prod-card reveal" data-cat="codos">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><path d="M6 30 Q6 6 30 6"/><circle cx="6" cy="30" r="3"/><path d="M27 6h3v3"/></svg>
+        <div class="prod-name" data-es="Elbolet" data-en="Elbolet">Elbolet</div>
+        <div class="prod-spec">ASME B16.11</div>
+        <div class="prod-tags"><span>NPT</span><span>SW</span></div>
+      </div>
+
+      <!-- TEES Y RAMALES -->
+      <div class="prod-card reveal" data-cat="tees">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><line x1="6" y1="18" x2="30" y2="18"/><line x1="18" y1="18" x2="18" y2="6"/><path d="M6 18v0M30 18v0M18 6v0"/></svg>
+        <div class="prod-name" data-es="Tee" data-en="Tee">Tee</div>
+        <div class="prod-spec">Class 3000 · 6000</div>
+        <div class="prod-tags"><span>NPT</span><span>BSPT</span><span>SW</span></div>
+      </div>
+
+      <div class="prod-card reveal reveal-delay-1" data-cat="tees">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><line x1="4" y1="18" x2="32" y2="18"/><line x1="18" y1="18" x2="18" y2="6"/><circle cx="18" cy="18" r="4"/></svg>
+        <div class="prod-name" data-es="Sockolet" data-en="Sockolet">Sockolet</div>
+        <div class="prod-spec">ASME B16.11</div>
+        <div class="prod-tags"><span>SW</span></div>
+      </div>
+
+      <div class="prod-card reveal reveal-delay-2" data-cat="tees">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><line x1="4" y1="18" x2="32" y2="18"/><line x1="18" y1="18" x2="18" y2="6"/><rect x="15" y="6" width="6" height="5" rx="1"/></svg>
+        <div class="prod-name" data-es="Thredolet" data-en="Thredolet">Thredolet</div>
+        <div class="prod-spec">ASME B16.11</div>
+        <div class="prod-tags"><span>NPT</span></div>
+      </div>
+
+      <div class="prod-card reveal" data-cat="tees">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><path d="M4 20 Q4 16 8 16 L28 16 Q32 16 32 20"/><line x1="18" y1="16" x2="18" y2="6"/></svg>
+        <div class="prod-name" data-es="Weldolet" data-en="Weldolet">Weldolet</div>
+        <div class="prod-spec">ASME B16.11</div>
+        <div class="prod-tags"><span>BW</span></div>
+      </div>
+
+      <div class="prod-card reveal reveal-delay-1" data-cat="tees">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><line x1="4" y1="18" x2="32" y2="18"/><line x1="18" y1="18" x2="18" y2="8"/><line x1="15" y1="8" x2="21" y2="8"/></svg>
+        <div class="prod-name" data-es="Nipolet" data-en="Nipolet">Nipolet</div>
+        <div class="prod-spec">ASME B16.11</div>
+        <div class="prod-tags"><span>NPT</span><span>SW</span></div>
+      </div>
+
+      <!-- CUPLAS Y NIPLES -->
+      <div class="prod-card reveal" data-cat="cuplas">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><rect x="8" y="13" width="20" height="10" rx="2"/><line x1="4" y1="18" x2="8" y2="18"/><line x1="28" y1="18" x2="32" y2="18"/></svg>
+        <div class="prod-name" data-es="Cupla" data-en="Full Coupling">Cupla</div>
+        <div class="prod-spec">Class 3000 · 6000</div>
+        <div class="prod-tags"><span>NPT</span><span>BSPT</span><span>SW</span></div>
+      </div>
+
+      <div class="prod-card reveal reveal-delay-1" data-cat="cuplas">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><path d="M6 13 L12 13 L16 16 L20 16 L24 13 L30 13 L30 23 L24 23 L20 20 L16 20 L12 23 L6 23 Z"/></svg>
+        <div class="prod-name" data-es="Cupla de Reducción" data-en="Reducing Coupling">Cupla de Reducción</div>
+        <div class="prod-spec">Class 3000</div>
+        <div class="prod-tags"><span>NPT</span><span>SW</span></div>
+      </div>
+
+      <div class="prod-card reveal reveal-delay-2" data-cat="cuplas">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><rect x="14" y="12" width="14" height="12" rx="2"/><line x1="4" y1="18" x2="14" y2="18"/></svg>
+        <div class="prod-name" data-es="Media Cupla" data-en="Half Coupling">Media Cupla</div>
+        <div class="prod-spec">Class 3000 · 6000</div>
+        <div class="prod-tags"><span>NPT</span><span>SW</span></div>
+      </div>
+
+      <div class="prod-card reveal" data-cat="cuplas">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><line x1="4" y1="18" x2="32" y2="18"/><rect x="10" y="14" width="6" height="8" rx="1"/><rect x="20" y="14" width="6" height="8" rx="1"/></svg>
+        <div class="prod-name" data-es="Niple" data-en="Nipple">Niple</div>
+        <div class="prod-spec">Schedule 80 · 160</div>
+        <div class="prod-tags"><span>NPT</span><span>BSPT</span></div>
+      </div>
+
+      <div class="prod-card reveal reveal-delay-1" data-cat="cuplas">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><path d="M4 18 L10 15 L10 21 Z"/><line x1="10" y1="18" x2="26" y2="18"/><path d="M32 18 L26 21 L26 15 Z"/></svg>
+        <div class="prod-name" data-es="Niple de Reducción" data-en="Reducing Nipple">Niple de Reducción</div>
+        <div class="prod-spec">Schedule 80</div>
+        <div class="prod-tags"><span>NPT</span></div>
+      </div>
+
+      <div class="prod-card reveal reveal-delay-2" data-cat="cuplas">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><circle cx="18" cy="18" r="10"/><circle cx="18" cy="18" r="5"/><line x1="18" y1="8" x2="18" y2="13"/></svg>
+        <div class="prod-name" data-es="Inserto de Reducción" data-en="Reducing Insert">Inserto de Reducción</div>
+        <div class="prod-spec">Class 3000</div>
+        <div class="prod-tags"><span>NPT</span><span>BSPT</span></div>
+      </div>
+
+      <div class="prod-card reveal" data-cat="cuplas">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><rect x="6" y="12" width="24" height="12" rx="6"/><rect x="11" y="15" width="14" height="6" rx="3"/></svg>
+        <div class="prod-name" data-es="Buje" data-en="Bushing">Buje</div>
+        <div class="prod-spec">Class 3000</div>
+        <div class="prod-tags"><span>NPT</span><span>BSPT</span></div>
+      </div>
+
+      <div class="prod-card reveal reveal-delay-1" data-cat="cuplas">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><rect x="8" y="13" width="20" height="10" rx="2"/><line x1="4" y1="18" x2="8" y2="18"/><line x1="28" y1="18" x2="32" y2="18"/><line x1="18" y1="13" x2="18" y2="10"/></svg>
+        <div class="prod-name" data-es="Entrerrosca" data-en="Street Elbow / Close Nipple">Entrerrosca</div>
+        <div class="prod-spec">Class 3000</div>
+        <div class="prod-tags"><span>NPT</span><span>BSPT</span></div>
+      </div>
+
+      <!-- TAPONES Y UNIONES -->
+      <div class="prod-card reveal" data-cat="tapones">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><rect x="18" y="10" width="12" height="16" rx="2"/><line x1="6" y1="18" x2="18" y2="18"/><path d="M30 13 v10"/></svg>
+        <div class="prod-name" data-es="Tapón" data-en="Plug">Tapón</div>
+        <div class="prod-spec">Class 3000 · 6000</div>
+        <div class="prod-tags"><span>NPT</span><span>BSPT</span></div>
+      </div>
+
+      <div class="prod-card reveal reveal-delay-1" data-cat="tapones">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><circle cx="18" cy="18" r="10"/><line x1="6" y1="18" x2="18" y2="18"/></svg>
+        <div class="prod-name" data-es="Tapa Redonda" data-en="Round Cap">Tapa Redonda</div>
+        <div class="prod-spec">Class 3000</div>
+        <div class="prod-tags"><span>NPT</span></div>
+      </div>
+
+      <div class="prod-card reveal reveal-delay-2" data-cat="tapones">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><path d="M18 8 L28 13 L28 23 L18 28 L8 23 L8 13 Z"/><line x1="4" y1="18" x2="8" y2="18"/></svg>
+        <div class="prod-name" data-es="Tapa Hexagonal" data-en="Hex Cap">Tapa Hexagonal</div>
+        <div class="prod-spec">Class 3000</div>
+        <div class="prod-tags"><span>NPT</span><span>BSPT</span></div>
+      </div>
+
+      <div class="prod-card reveal" data-cat="tapones">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><line x1="4" y1="18" x2="32" y2="18"/><circle cx="18" cy="18" r="7"/><line x1="18" y1="11" x2="18" y2="25"/></svg>
+        <div class="prod-name" data-es="Unión Doble Standard" data-en="Standard Union">Unión Doble Standard</div>
+        <div class="prod-spec">Class 3000</div>
+        <div class="prod-tags"><span>NPT</span><span>BSPT</span></div>
+      </div>
+
+      <div class="prod-card reveal reveal-delay-1" data-cat="tapones">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><line x1="4" y1="18" x2="32" y2="18"/><circle cx="18" cy="18" r="7"/><circle cx="18" cy="18" r="3"/></svg>
+        <div class="prod-name" data-es="Unión a Golpe" data-en="Hammer Union">Unión a Golpe</div>
+        <div class="prod-spec">Class 3000</div>
+        <div class="prod-tags"><span>NPT</span></div>
+      </div>
+
+      <div class="prod-card reveal reveal-delay-2" data-cat="tapones">
+        <svg class="prod-icon" viewBox="0 0 36 36" fill="none" stroke="#003076" stroke-width="1.5" stroke-linecap="round"><line x1="4" y1="18" x2="32" y2="18"/><circle cx="18" cy="18" r="7"/><path d="M15 15 Q18 12 21 15 Q18 18 15 15Z" fill="rgba(246,180,14,.3)" stroke="none"/></svg>
+        <div class="prod-name" data-es="Unión con Asiento de Bronce" data-en="Union with Bronze Seat">Unión con Asiento de Bronce</div>
+        <div class="prod-spec">Class 3000</div>
+        <div class="prod-tags"><span>NPT</span><span>BSPT</span></div>
+      </div>
+
+    </div><!-- /prod-grid -->
+  </div>
+</section>
+
+<!-- POR QUÉ CH -->
+<section id="diferencial">
+  <div class="section-inner">
+    <div class="section-tag" data-es="Por qué CH" data-en="Why CH">Por qué CH</div>
+    <h2 data-es="50 años fabricando lo que la industria exige" data-en="50 years manufacturing what industry demands">50 años fabricando lo que la industria exige</h2>
+    <p class="section-lead" data-es="Nacimos en 1975 con raíces italianas y crecimos fabricando cada pieza con el estándar que el sector oil &amp; gas y petroquímico requiere." data-en="Founded in 1975 with Italian roots, we have grown manufacturing every piece to the standard that the oil &amp; gas and petrochemical sector requires.">Nacimos en 1975 con raíces italianas y crecimos fabricando cada pieza con el estándar que el sector oil &amp; gas y petroquímico requiere.</p>
+    <div class="diff-grid">
+      <div class="diff-card reveal">
+        <div class="diff-line"></div>
+        <div class="diff-num">01</div>
+        <div class="diff-title" data-es="Fabricación propia" data-en="In-house manufacturing">Fabricación propia</div>
+        <div class="diff-body" data-es="Cada accesorio sale de nuestra planta de 600 m² en Buenos Aires. Controlamos la materia prima, el proceso y el despacho. Sin intermediarios en la producción." data-en="Every accessory comes from our 600 m² plant in Buenos Aires. We control raw materials, process and dispatch. No intermediaries in production.">Cada accesorio sale de nuestra planta de 600 m² en Buenos Aires. Controlamos la materia prima, el proceso y el despacho. Sin intermediarios en la producción.</div>
+      </div>
+      <div class="diff-card reveal reveal-delay-1">
+        <div class="diff-line"></div>
+        <div class="diff-num">02</div>
+        <div class="diff-title" data-es="Stock permanente" data-en="Permanent stock">Stock permanente</div>
+        <div class="diff-body" data-es="El 95% de nuestro catálogo está disponible para entrega inmediata. Entendemos los tiempos de obra. Mantener inventario real es parte de nuestro compromiso." data-en="95% of our catalogue is available for immediate delivery. We understand project timelines. Maintaining real inventory is part of our commitment.">El 95% de nuestro catálogo está disponible para entrega inmediata. Entendemos los tiempos de obra. Mantener inventario real es parte de nuestro compromiso.</div>
+      </div>
+      <div class="diff-card reveal reveal-delay-2">
+        <div class="diff-line"></div>
+        <div class="diff-num">03</div>
+        <div class="diff-title" data-es="Asesoramiento técnico directo" data-en="Direct technical support">Asesoramiento técnico directo</div>
+        <div class="diff-body" data-es="Venta directa, sin distribuidores. Nuestro equipo te ayuda a seleccionar el accesorio correcto según norma, presión de trabajo y aplicación específica." data-en="Direct sales, no distributors. Our team helps you select the right accessory by standard, working pressure and specific application.">Venta directa, sin distribuidores. Nuestro equipo te ayuda a seleccionar el accesorio correcto según norma, presión de trabajo y aplicación específica.</div>
+      </div>
+      <div class="diff-card reveal">
+        <div class="diff-line"></div>
+        <div class="diff-num">04</div>
+        <div class="diff-title" data-es="Raíces italianas" data-en="Italian roots">Raíces italianas</div>
+        <div class="diff-body" data-es="El esfuerzo y la precisión de la tradición industrial italiana nos forjaron. Esa herencia se refleja en cada pieza, en cada control dimensional y en nuestra exigencia con la calidad." data-en="The effort and precision of Italian industrial tradition forged us. That heritage is reflected in every piece, every dimensional check and our quality standards.">El esfuerzo y la precisión de la tradición industrial italiana nos forjaron. Esa herencia se refleja en cada pieza, en cada control dimensional y en nuestra exigencia con la calidad.</div>
+      </div>
+      <div class="diff-card reveal reveal-delay-1">
+        <div class="diff-line"></div>
+        <div class="diff-num">05</div>
+        <div class="diff-title" data-es="Trazabilidad completa" data-en="Full traceability">Trazabilidad completa</div>
+        <div class="diff-body" data-es="Cada lote de producción cuenta con documentación técnica, control dimensional y certificado de material. Cumplimos con los requisitos de auditoría de nuestros clientes." data-en="Each production batch has technical documentation, dimensional control and material certificate. We comply with our clients' audit requirements.">Cada lote de producción cuenta con documentación técnica, control dimensional y certificado de material. Cumplimos con los requisitos de auditoría de nuestros clientes.</div>
+      </div>
+      <div class="diff-card reveal reveal-delay-2">
+        <div class="diff-line"></div>
+        <div class="diff-num">06</div>
+        <div class="diff-title" data-es="Clientes de referencia" data-en="Reference clients">Clientes de referencia</div>
+        <div class="diff-body" data-es="Raizen, AESA, Servin Ingeniería, Complemet y Victor Contreras confían en CH para sus proyectos industriales más exigentes en Argentina." data-en="Raizen, AESA, Servin Ingeniería, Complemet and Victor Contreras trust CH for their most demanding industrial projects in Argentina.">Raizen, AESA, Servin Ingeniería, Complemet y Victor Contreras confían en CH para sus proyectos industriales más exigentes en Argentina.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIAS -->
+<section id="industrias">
+  <div class="section-inner">
+    <div class="section-tag" data-es="Sectores industriales" data-en="Industrial sectors">Sectores industriales</div>
+    <h2 data-es="Aplicaciones críticas en sectores de alta exigencia" data-en="Critical applications in high-demand sectors">Aplicaciones críticas en sectores de alta exigencia</h2>
+    <p class="section-lead" data-es="Nuestros accesorios trabajan en instalaciones donde no hay margen de error: oleoductos, gasoductos, redes de incendio y plantas petroquímicas." data-en="Our accessories work in installations where there is no margin for error: oil pipelines, gas lines, fire networks and petrochemical plants.">Nuestros accesorios trabajan en instalaciones donde no hay margen de error: oleoductos, gasoductos, redes de incendio y plantas petroquímicas.</p>
+    <div class="ind-grid">
+      <div class="ind-card reveal">
+        <svg class="ind-icon" viewBox="0 0 44 44" fill="none" stroke="rgba(117,170,219,.7)" stroke-width="1.5" stroke-linecap="round"><circle cx="22" cy="22" r="14"/><line x1="22" y1="8" x2="22" y2="36"/><line x1="8" y1="22" x2="36" y2="22"/><path d="M14 14 L30 30M30 14 L14 30" opacity=".4"/></svg>
+        <div class="ind-title" data-es="Oil &amp; Gas" data-en="Oil &amp; Gas">Oil &amp; Gas</div>
+        <div class="ind-body" data-es="Oleoductos, gasoductos y conexiones de alta presión en instalaciones upstream y downstream. Nuestros accesorios cumplen con NACE MR0175 para entornos con H₂S." data-en="Pipelines, gas lines and high-pressure connections in upstream and downstream facilities. Our accessories comply with NACE MR0175 for H₂S environments.">Oleoductos, gasoductos y conexiones de alta presión en instalaciones upstream y downstream. Nuestros accesorios cumplen con NACE MR0175 para entornos con H₂S.</div>
+        <div class="ind-products"><span>ASME B16.11</span><span>NACE MR0175</span><span>Class 6000</span></div>
+      </div>
+      <div class="ind-card reveal reveal-delay-1">
+        <svg class="ind-icon" viewBox="0 0 44 44" fill="none" stroke="rgba(117,170,219,.7)" stroke-width="1.5" stroke-linecap="round"><path d="M8 36 L8 20 L22 10 L36 20 L36 36"/><line x1="8" y1="36" x2="36" y2="36"/><rect x="17" y="26" width="10" height="10"/><path d="M22 10 L22 6"/></svg>
+        <div class="ind-title" data-es="Redes de Incendio" data-en="Fire Protection Networks">Redes de Incendio</div>
+        <div class="ind-body" data-es="Sistemas de supresión de incendios en plantas industriales, edificios e infraestructura crítica. Accesorios certificados para presiones de trabajo de hasta 6000 PSI." data-en="Fire suppression systems in industrial plants, buildings and critical infrastructure. Accessories certified for working pressures up to 6000 PSI.">Sistemas de supresión de incendios en plantas industriales, edificios e infraestructura crítica. Accesorios certificados para presiones de trabajo de hasta 6000 PSI.</div>
+        <div class="ind-products"><span>ASTM A105</span><span>NPT · BSPT</span><span>Class 3000</span></div>
+      </div>
+      <div class="ind-card reveal reveal-delay-2">
+        <svg class="ind-icon" viewBox="0 0 44 44" fill="none" stroke="rgba(117,170,219,.7)" stroke-width="1.5" stroke-linecap="round"><rect x="8" y="16" width="28" height="20" rx="2"/><path d="M14 16 L14 10 L30 10 L30 16"/><line x1="22" y1="10" x2="22" y2="6"/><circle cx="22" cy="24" r="4"/><line x1="22" y1="28" x2="22" y2="36"/></svg>
+        <div class="ind-title" data-es="Petroquímica" data-en="Petrochemical">Petroquímica</div>
+        <div class="ind-body" data-es="Plantas de refinería, procesos con fluidos corrosivos e instalaciones de alta temperatura. Accesorios en ASTM A105 con tratamientos especiales disponibles." data-en="Refinery plants, processes with corrosive fluids and high-temperature installations. Accessories in ASTM A105 with special treatments available.">Plantas de refinería, procesos con fluidos corrosivos e instalaciones de alta temperatura. Accesorios en ASTM A105 con tratamientos especiales disponibles.</div>
+        <div class="ind-products"><span>ASTM A105</span><span>NACE</span><span>SW · BW</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NORMAS -->
+<section id="normas">
+  <div class="section-inner">
+    <div class="section-tag" data-es="Normas y calidad" data-en="Standards &amp; quality">Normas y calidad</div>
+    <h2 data-es="Fabricamos bajo las normas internacionales más exigentes" data-en="We manufacture under the most demanding international standards">Fabricamos bajo las normas internacionales más exigentes</h2>
+    <p class="section-lead" data-es="ASME, ASTM y NACE son el punto de partida, no el destino. Cada accesorio que sale de nuestra planta cumple con las especificaciones dimensionales, mecánicas y de material requeridas." data-en="ASME, ASTM and NACE are the starting point, not the destination. Every accessory that leaves our plant meets the required dimensional, mechanical and material specifications.">ASME, ASTM y NACE son el punto de partida, no el destino. Cada accesorio que sale de nuestra planta cumple con las especificaciones dimensionales, mecánicas y de material requeridas.</p>
+    <div class="normas-grid">
+      <div class="norma-card reveal">
+        <span class="norma-badge">ASME</span>
+        <div class="norma-title">ASME B16.11 · B16.9</div>
+        <div class="norma-body" data-es="American Society of Mechanical Engineers. Norma de referencia para accesorios forjados de acero, definiendo dimensiones, tolerancias y presiones de trabajo para cada clase y diámetro." data-en="American Society of Mechanical Engineers. Reference standard for forged steel fittings, defining dimensions, tolerances and working pressures for each class and diameter.">American Society of Mechanical Engineers. Norma de referencia para accesorios forjados de acero, definiendo dimensiones, tolerancias y presiones de trabajo para cada clase y diámetro.</div>
+      </div>
+      <div class="norma-card reveal reveal-delay-1">
+        <span class="norma-badge">ASTM</span>
+        <div class="norma-title">ASTM A105 · A182</div>
+        <div class="norma-body" data-es="American Society for Testing and Materials. Especificación de material para accesorios forjados de acero al carbono para servicio a temperatura ambiente y elevada." data-en="American Society for Testing and Materials. Material specification for carbon steel forged fittings for ambient and elevated temperature service.">American Society for Testing and Materials. Especificación de material para accesorios forjados de acero al carbono para servicio a temperatura ambiente y elevada.</div>
+      </div>
+      <div class="norma-card reveal reveal-delay-2">
+        <span class="norma-badge">NACE</span>
+        <div class="norma-title">NACE MR0175 / ISO 15156</div>
+        <div class="norma-body" data-es="National Association of Corrosion Engineers. Estándar para materiales en entornos con sulfuro de hidrógeno (H₂S) en industrias de petróleo y gas. Aplicable a equipos en servicio agresivo." data-en="National Association of Corrosion Engineers. Standard for materials in hydrogen sulphide (H₂S) environments in oil and gas industries. Applicable to equipment in aggressive service.">National Association of Corrosion Engineers. Estándar para materiales en entornos con sulfuro de hidrógeno (H₂S) en industrias de petróleo y gas. Aplicable a equipos en servicio agresivo.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTES -->
+<section id="clientes">
+  <div class="clientes-inner">
+    <p class="clients-label" data-es="Empresas que confían en CH" data-en="Companies that trust CH">Empresas que confían en CH</p>
+    <div class="clients-row">
+      <span class="client-name">Raizen</span>
+      <span class="client-name">AESA</span>
+      <span class="client-name">Servin Ingeniería</span>
+      <span class="client-name">Complemet</span>
+      <span class="client-name">Victor Contreras</span>
+    </div>
+  </div>
+</section>
+
+<!-- CATÁLOGO CTA -->
+<section id="catalogo">
+  <div class="cat-inner">
+    <div>
+      <div class="section-tag" data-es="Catálogo técnico" data-en="Technical catalogue">Catálogo técnico</div>
+      <h2 data-es="Fichas dimensionales, presiones de trabajo y materiales" data-en="Dimensional data sheets, working pressures and materials">Fichas dimensionales, presiones de trabajo y materiales</h2>
+      <p class="cat-lead" data-es="El catálogo técnico CH incluye especificaciones completas para las 20 familias de productos: dimensiones, rangos de presión por clase, materiales según ASTM y normas aplicables. Descarga gratuita, sin registro." data-en="The CH technical catalogue includes complete specifications for all 20 product families: dimensions, pressure ranges per class, ASTM materials and applicable standards. Free download, no registration required.">El catálogo técnico CH incluye especificaciones completas para las 20 familias de productos: dimensiones, rangos de presión por clase, materiales según ASTM y normas aplicables. Descarga gratuita, sin registro.</p>
+    </div>
+    <div class="cat-cta-wrap">
+      <a href="catalogo/CH-Catalogo-Tecnico.pdf" download class="btn-download">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span data-es="Descargar PDF" data-en="Download PDF">Descargar PDF</span>
+      </a>
+      <p class="cat-note" data-es="PDF · Sin registro · Actualizado 2025" data-en="PDF · No registration · Updated 2025">PDF · Sin registro · Actualizado 2025</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div>
+        <div class="section-tag" data-es="Contacto" data-en="Contact">Contacto</div>
+        <h2 data-es="¿Necesitás un accesorio específico?" data-en="Do you need a specific accessory?">¿Necesitás un accesorio específico?</h2>
+        <p class="section-lead" data-es="Completá el formulario con los datos de tu proyecto y te respondemos con disponibilidad, precio y ficha técnica." data-en="Fill in the form with your project details and we will respond with availability, price and technical data sheet.">Completá el formulario con los datos de tu proyecto y te respondemos con disponibilidad, precio y ficha técnica.</p>
+        <div class="contact-info">
+          <div class="contact-detail">
+            <div class="c-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#003076" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.006 1.18 2 2 0 012 .006h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+            </div>
+            <div>
+              <div class="c-label" data-es="WhatsApp / Teléfono" data-en="WhatsApp / Phone">WhatsApp / Teléfono</div>
+              <div class="c-val"><a href="https://wa.me/5491164879739">+54 9 11 6487-9739</a></div>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="c-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#003076" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="c-label">Email</div>
+              <div class="c-val"><a href="mailto:info@chargentina.com.ar">info@chargentina.com.ar</a></div>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="c-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#003076" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="c-label" data-es="Planta" data-en="Plant">Planta</div>
+              <div class="c-val">Buenos Aires, Argentina</div>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="c-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#003076" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>
+            </div>
+            <div>
+              <div class="c-label" data-es="Sitio web" data-en="Website">Sitio web</div>
+              <div class="c-val"><a href="http://www.chargentina.com.ar">www.chargentina.com.ar</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- FormSubmit.co: gratuito, sin backend. Se activa automáticamente
+           cuando info@chargentina.com.ar reciba el primer email de confirmación.
+           No requiere ningún cambio de código cuando el mail esté listo. -->
+      <form class="contact-form" action="https://formsubmit.co/info@chargentina.com.ar" method="POST" id="contact-form">
+        <!-- Configuración FormSubmit -->
+        <input type="hidden" name="_subject" value="Nueva consulta técnica — CH Argentina">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://chargentina.vercel.app/#contacto">
+        <input type="hidden" name="_autoresponse" value="Gracias por contactarte con CH Argentina. Recibimos tu consulta y te responderemos a la brevedad con disponibilidad y ficha técnica.">
+        <div class="form-row">
+          <div class="form-group">
+            <label data-es="Nombre" data-en="Name">Nombre</label>
+            <input type="text" name="nombre" required placeholder="Juan García">
+          </div>
+          <div class="form-group">
+            <label data-es="Empresa" data-en="Company">Empresa</label>
+            <input type="text" name="empresa" placeholder="Empresa S.A.">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" name="email" required placeholder="juan@empresa.com">
+          </div>
+          <div class="form-group">
+            <label data-es="Teléfono" data-en="Phone">Teléfono</label>
+            <input type="tel" name="telefono" placeholder="+54 11 0000-0000">
+          </div>
+        </div>
+        <div class="form-group">
+          <label data-es="Sector / Rubro" data-en="Industry sector">Sector / Rubro</label>
+          <select name="sector">
+            <option value="" data-es="Seleccionar..." data-en="Select...">Seleccionar...</option>
+            <option value="oilandgas" data-es="Oil &amp; Gas" data-en="Oil &amp; Gas">Oil &amp; Gas</option>
+            <option value="incendio" data-es="Redes de Incendio" data-en="Fire Protection">Redes de Incendio</option>
+            <option value="petroquimica" data-es="Petroquímica" data-en="Petrochemical">Petroquímica</option>
+            <option value="construccion" data-es="Construcción" data-en="Construction">Construcción</option>
+            <option value="otro" data-es="Otro" data-en="Other">Otro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label data-es="Consulta técnica" data-en="Technical inquiry">Consulta técnica</label>
+          <textarea name="consulta" placeholder="Ej: Necesito codos 90° NPT 2&quot; Class 3000, ASTM A105. Cantidad: 50 unidades." rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn-submit" data-es="Enviar consulta" data-en="Send inquiry">Enviar consulta</button>
+        <p style="font-size:12px;color:var(--steel);margin-top:8px;" data-es="También podés escribirnos directo por WhatsApp." data-en="You can also reach us directly via WhatsApp.">También podés escribirnos directo por WhatsApp.</p>
+      </form>
+      <!-- Mensaje de éxito (oculto por defecto, se muestra tras submit exitoso) -->
+      <div id="form-success" style="display:none;margin-top:16px;padding:16px 20px;background:#f0faf4;border:1px solid #008C45;border-radius:4px;color:#005c2e;font-size:14px;">
+        ✓ <strong data-es="Consulta enviada." data-en="Inquiry sent.">Consulta enviada.</strong>
+        <span data-es=" Te respondemos con disponibilidad y ficha técnica a la brevedad." data-en=" We'll get back to you with availability and technical data sheet shortly."> Te respondemos con disponibilidad y ficha técnica a la brevedad.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <svg class="footer-logo" viewBox="0 0 581.81 620.81" xmlns="http://www.w3.org/2000/svg">
+          <path fill="rgba(255,255,255,.7)" d="M521.43,360.96c2.95.74,5.91,14.76-2.27,23.16l-15.87,16.29c-17.91,18.38-39.82,31.82-63.79,41.32-3.39,1.34-6.61,3.1-10.43,1.35-1.98-7.4-2.19-15.4,4.25-17.38,6.28-1.93,10.81-6.11,13.16-12.26.75-1.95,1.6-4.18,1.79-6.26l.56-6.14-.21-53.89-.58-19.54c-1.29-1.68-4.48-5.16-6.76-5.28l-63.11-.14c-3.68,0-6.36,1.17-9.09,3.77-4.24,4.04-3.01,10.1-3.04,15.67l-.13,21.94v54.26s.65,15.16.65,15.16c.32,7.39,7.92,13.18,14.76,10.86,2.37-.8,4.89-1.63,6.9-.38,3.41,2.11,4.66,10.15,2.48,13.42-1.24,1.86-3.98,3.17-6.57,3.77l-7.79,1.79-16.74,3.53-17.9,3.1-19.38,1.62c-9.25.77-18.16,2.67-27.5,1.82-4.79-.44-7.08-10.18-3.55-14.81,1.79-2.35,4.53-3.14,7.92-3.17,5.9-.06,12.29-3.68,13.82-9.74l.47-9.39c.27-5.31.24-10.16.32-15.37l.09-6.31-.13-24.2-.08-21.84-.15-17.33-.28-171.75c0-5.19-4.62-10.26-8.87-11.79s-8.97-.71-12.73-2.44c-4.31-1.99-4.19-16.35,1.75-16.31l17.63.11,8.35.61,11.9.83,8.07.83,10.34,1.48,13.51,2.04,20.89,4.36c4.48.93,7.2,3.2,6.96,8.35-.15,3.2-.46,6.59-1.3,10.03-2.57.73-5.83.34-8.09-.82-5.86-3.02-11.73.78-14.6,7.11l-.37,59.18-.33,39.12c-.03,3.95,2.59,8.85,6.73,9.35l7.41.91h62.25c3.57,0,6.16-3.6,6.16-6.77l-.06-63.85c0-3.13-.39-7.33-1.03-10.18-1.75-7.76-9.37-12.44-16.11-14.88-3.07-1.11-3.67-3.32-3.88-6.19-.26-3.57-.3-6.81.32-10.3.51-2.87,2.93-4.88,5.8-3.8l9.79,3.7c18.36,9.15,35.51,19.63,50.87,33.19,9.07,8,17.29,15.97,24.25,25.76,6.31,8.87,4.23,18.93.41,19.37-1.05.12-3.06-.89-3.78-1.64l-3.42-3.58c-1.89-1.98-5.22-2.34-7.46-.26-1.81,1.69-4.14,4.83-4.16,7.6l-.29,69.89-.02,17.25.24,11.2c.13,5.9,4.15,10.39,7.79,10.2,1.65-.09,3.72-1.34,5.11-2.52l4.42-3.76c.74-.63,2.88-1.2,3.74-.99Z"/>
+          <path fill="rgba(255,255,255,.7)" d="M233.78,375.58c4.75-4.52,12.26-3.6,15.48,1.83l.39,35.32.15,25.59v7.58s.17,22.23.17,22.23c.03,4.17-4.61,5.15-7.84,4.24l-8.9-2.5-15.69-5.65-8.48-2.7-13.39-3.03-28.12-6.85c-17.74-4.32-33.96-11.31-50.01-20.16l-16.21-10.48-7.24-5.6c-16.52-12.78-29.24-29.64-38.61-48.31-5.65-11.27-8.62-22.37-11.09-34.5-1.65-8.11-1.55-16.12-1.62-24.52-.07-8.36.43-16.19,2.67-24.16l3.12-11.04,3.35-8.68c4.66-12.08,11.58-22.32,19.63-32.5,19.74-24.95,49.28-39.11,79.34-48.15l16.11-3.45c6.38-1.37,12.35-1.67,19.04-1.88l14.82-.45c23.73-.72,24.25-19.73,29.34-24.99,4.36-4.49,19.84-5.4,19.84,1.18v102.6c-.02,2.12-1.54,5.7-3.06,6.58-3.98,2.31-8.92,2.5-13.17.61-4.03-4.6-2.21-12.98-6.65-23.59l-3.51-8.4c-5.96-14.25-24.58-26.11-39.2-28.52-16.69-2.75-32.91.38-47.14,9.52-10.64,6.83-18.1,17.07-25.02,27.62l-3.05,5.95-3.36,7.81c-3.17,7.37-5.06,14.88-6.34,22.76l-1.86,11.47-.79,9.49.03,26.99,2.46,17.55,5.52,22.82c4.68,15.08,12.17,28.1,23.41,39.22l7.13,7.04c5.35,3.95,10.67,8.2,16.9,10.55l7,2.64c6.05,2.28,12.64,2.85,19.17,3.13l9.12-1.04c5.07-.58,9.27-2.07,13.86-4.13,11.07-4.96,19.14-13.9,24.02-25.15l3.31-7.63,5-14.26Z"/>
+          <ellipse fill="none" stroke="rgba(255,255,255,.4)" stroke-width="4" stroke-miterlimit="10" cx="290.91" cy="310.41" rx="265.65" ry="181.85"/>
+          <ellipse fill="none" stroke="rgba(255,255,255,.25)" stroke-width="10" stroke-miterlimit="10" cx="290.91" cy="310.41" rx="283.91" ry="194.34"/>
+        </svg>
+        <p class="footer-tagline" data-es="Accesorios de acero forjado para cañerías de alta presión. Fabricación propia desde 1975. Buenos Aires, Argentina." data-en="Forged steel accessories for high-pressure piping. In-house manufacturing since 1975. Buenos Aires, Argentina.">Accesorios de acero forjado para cañerías de alta presión. Fabricación propia desde 1975. Buenos Aires, Argentina.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title" data-es="Empresa" data-en="Company">Empresa</div>
+        <a href="#diferencial" data-es="Quiénes somos" data-en="About us">Quiénes somos</a>
+        <a href="#industrias" data-es="Sectores industriales" data-en="Industrial sectors">Sectores industriales</a>
+        <a href="#normas" data-es="Normas y calidad" data-en="Standards &amp; quality">Normas y calidad</a>
+        <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title" data-es="Productos" data-en="Products">Productos</div>
+        <a href="#productos" data-es="Codos 90° y 45°" data-en="90° and 45° Elbows">Codos 90° y 45°</a>
+        <a href="#productos" data-es="Tees y Ramales" data-en="Tees &amp; Outlets">Tees y Ramales</a>
+        <a href="#productos" data-es="Cuplas y Niples" data-en="Couplings &amp; Nipples">Cuplas y Niples</a>
+        <a href="#productos" data-es="Tapones y Uniones" data-en="Plugs &amp; Unions">Tapones y Uniones</a>
+        <a href="#catalogo" data-es="Catálogo técnico" data-en="Technical catalogue">Catálogo técnico</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title" data-es="Contacto" data-en="Contact">Contacto</div>
+        <a href="https://wa.me/5491164879739">WhatsApp: +54 9 11 6487-9739</a>
+        <a href="mailto:info@chargentina.com.ar">info@chargentina.com.ar</a>
+        <a href="http://www.chargentina.com.ar">www.chargentina.com.ar</a>
+        <a>Buenos Aires, Argentina</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy" data-es="© 2025 CH Accesorios de Acero. Todos los derechos reservados." data-en="© 2025 CH Steel Accessories. All rights reserved.">© 2025 CH Accesorios de Acero. Todos los derechos reservados.</p>
+      <div class="footer-norms">
+        <span>ASME B16.11</span>
+        <span>ASTM A105</span>
+        <span>NACE MR0175</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/5491164879739" class="wa-float" target="_blank" rel="noopener" title="Contactar por WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+// ── NAVBAR SCROLL ──
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// ── MOBILE MENU ──
+function toggleMenu() {
+  document.getElementById('mobile-menu').classList.toggle('open');
+}
+
+// ── LANGUAGE TOGGLE ──
+let currentLang = 'es';
+function toggleLang() {
+  currentLang = currentLang === 'es' ? 'en' : 'es';
+  document.getElementById('lang-btn').textContent = currentLang === 'es' ? 'EN' : 'ES';
+  document.documentElement.lang = currentLang;
+  document.querySelectorAll('[data-es]').forEach(el => {
+    const val = el.getAttribute('data-' + currentLang);
+    if (!val) return;
+    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+      el.placeholder = val;
+    } else if (el.tagName === 'OPTION') {
+      el.textContent = val;
+    } else {
+      el.innerHTML = val;
+    }
+  });
+}
+
+// ── PRODUCT FILTER ──
+function filterProds(btn, cat) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.prod-card').forEach(card => {
+    const show = cat === 'all' || card.dataset.cat === cat;
+    card.style.display = show ? '' : 'none';
+  });
+}
+
+// ── SCROLL REVEAL ──
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// ── COUNTER ANIMATION ──
+function animateCounter(el, target, suffix) {
+  let start = 0;
+  const dur = 1800;
+  const step = 16;
+  const inc = target / (dur / step);
+  const timer = setInterval(() => {
+    start = Math.min(start + inc, target);
+    el.textContent = Math.floor(start) + suffix;
+    if (start >= target) clearInterval(timer);
+  }, step);
+}
+
+const trustObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const nums = document.querySelectorAll('.trust-num');
+      animateCounter(nums[0], 50, '');
+      animateCounter(nums[1], 20, '');
+      animateCounter(nums[2], 95, '');
+      trustObs.disconnect();
+    }
+  });
+}, { threshold: 0.5 });
+const trustEl = document.querySelector('#trust');
+if (trustEl) trustObs.observe(trustEl);
+
+// ── FORM: feedback visual inmediato (FormSubmit hace el POST real) ──
+const contactForm = document.getElementById('contact-form');
+if (contactForm) {
+  contactForm.addEventListener('submit', () => {
+    const btn = contactForm.querySelector('.btn-submit');
+    btn.textContent = currentLang === 'es' ? 'Enviando...' : 'Sending...';
+    btn.disabled = true;
+    btn.style.opacity = '.7';
+  });
+}
+// Mostrar mensaje de éxito si Formsubmit redirige con ?success=true
+if (window.location.hash === '#contacto' && new URLSearchParams(window.location.search).get('success') === 'true') {
+  const success = document.getElementById('form-success');
+  if (success) success.style.display = 'block';
+}
+</script>
+</body>
+</html>
